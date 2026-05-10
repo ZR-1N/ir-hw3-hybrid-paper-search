@@ -1,0 +1,21 @@
+﻿query,relevant_keyword,method,Precision@5,Recall@5,MRR
+diffusion model for image super resolution,diffusion super-resolution,BM25,0.2,0.08333333333333333,1.0
+diffusion model for image super resolution,diffusion super-resolution,Vector,1.0,0.4166666666666667,1.0
+diffusion model for image super resolution,diffusion super-resolution,Naive Hybrid,1.0,0.4166666666666667,1.0
+diffusion model for image super resolution,diffusion super-resolution,Field-aware Hybrid,1.0,0.4166666666666667,1.0
+transformer architecture for image super resolution,transformer super-resolution,BM25,0.4,0.16666666666666666,0.3333333333333333
+transformer architecture for image super resolution,transformer super-resolution,Vector,0.6,0.25,1.0
+transformer architecture for image super resolution,transformer super-resolution,Naive Hybrid,0.4,0.16666666666666666,0.3333333333333333
+transformer architecture for image super resolution,transformer super-resolution,Field-aware Hybrid,0.8,0.3333333333333333,0.5
+fluorescence microscopy super resolution small datasets,fluorescence microscopy super-resolution,BM25,1.0,0.4166666666666667,1.0
+fluorescence microscopy super resolution small datasets,fluorescence microscopy super-resolution,Vector,1.0,0.4166666666666667,1.0
+fluorescence microscopy super resolution small datasets,fluorescence microscopy super-resolution,Naive Hybrid,1.0,0.4166666666666667,1.0
+fluorescence microscopy super resolution small datasets,fluorescence microscopy super-resolution,Field-aware Hybrid,1.0,0.4166666666666667,1.0
+diffusion model for image restoration,diffusion image restoration,BM25,1.0,0.4166666666666667,1.0
+diffusion model for image restoration,diffusion image restoration,Vector,1.0,0.4166666666666667,1.0
+diffusion model for image restoration,diffusion image restoration,Naive Hybrid,1.0,0.4166666666666667,1.0
+diffusion model for image restoration,diffusion image restoration,Field-aware Hybrid,1.0,0.4166666666666667,1.0
+single image super resolution with deep learning,single image super-resolution,BM25,1.0,0.4166666666666667,1.0
+single image super resolution with deep learning,single image super-resolution,Vector,1.0,0.4166666666666667,1.0
+single image super resolution with deep learning,single image super-resolution,Naive Hybrid,1.0,0.4166666666666667,1.0
+single image super resolution with deep learning,single image super-resolution,Field-aware Hybrid,1.0,0.4166666666666667,1.0

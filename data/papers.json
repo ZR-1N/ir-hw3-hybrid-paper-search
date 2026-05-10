@@ -1,0 +1,1343 @@
+[
+  {
+    "id": "paper_001",
+    "arxiv_id": "2405.17261v2",
+    "title": "Does Diffusion Beat GAN in Image Super Resolution?",
+    "abstract": "There is a prevalent opinion that diffusion-based models outperform GAN-based counterparts in the Image Super Resolution (ISR) problem. However, in most studies, diffusion-based ISR models employ larger networks and are trained longer than the GAN baselines. This raises the question of whether the high performance stems from the superiority of the diffusion paradigm or if it is a consequence of the increased scale and the greater computational resources of the contemporary studies. In our work, we thoroughly compare diffusion-based and GAN-based Super Resolution models under controlled settings, with both approaches having matched architecture, model and dataset sizes, and computational budget. We show that a GAN-based model can achieve results comparable or superior to a diffusion-based model. Additionally, we explore the impact of popular design choices, such as text conditioning and augmentation on the performance of ISR models, showcasing their effect in several downstream tasks. We will release the inference code and weights of our scaled GAN.",
+    "authors": [
+      "Denis Kuznedelev",
+      "Valerii Startsev",
+      "Daniil Shlenskii",
+      "Sergey Kastryulin"
+    ],
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2405.17261v2",
+    "keywords": [
+      "diffusion super-resolution"
+    ],
+    "categories": [
+      "eess.IV",
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "paper_002",
+    "arxiv_id": "2307.00781v1",
+    "title": "ACDMSR: Accelerated Conditional Diffusion Models for Single Image Super-Resolution",
+    "abstract": "Diffusion models have gained significant popularity in the field of image-to-image translation. Previous efforts applying diffusion models to image super-resolution (SR) have demonstrated that iteratively refining pure Gaussian noise using a U-Net architecture trained on denoising at various noise levels can yield satisfactory high-resolution images from low-resolution inputs. However, this iterative refinement process comes with the drawback of low inference speed, which strongly limits its applications. To speed up inference and further enhance the performance, our research revisits diffusion models in image super-resolution and proposes a straightforward yet significant diffusion model-based super-resolution method called ACDMSR (accelerated conditional diffusion model for image super-resolution). Specifically, our method adapts the standard diffusion model to perform super-resolution through a deterministic iterative denoising process. Our study also highlights the effectiveness of using a pre-trained SR model to provide the conditional image of the given low-resolution (LR) image to achieve superior high-resolution results. We demonstrate that our method surpasses previous attempts in qualitative and quantitative results through extensive experiments conducted on benchmark datasets such as Set5, Set14, Urban100, BSD100, and Manga109. Moreover, our approach generates more visually realistic counterparts for low-resolution images, emphasizing its effectiveness in practical scenarios.",
+    "authors": [
+      "Axi Niu",
+      "Pham Xuan Trung",
+      "Kang Zhang",
+      "Jinqiu Sun",
+      "Yu Zhu",
+      "In So Kweon",
+      "Yanning Zhang"
+    ],
+    "year": 2023,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2307.00781v1",
+    "keywords": [
+      "diffusion super-resolution"
+    ],
+    "categories": [
+      "cs.CV",
+      "eess.IV"
+    ]
+  },
+  {
+    "id": "paper_003",
+    "arxiv_id": "2211.16678v1",
+    "title": "FREDSR: Fourier Residual Efficient Diffusive GAN for Single Image Super Resolution",
+    "abstract": "FREDSR is a GAN variant that aims to outperform traditional GAN models in specific tasks such as Single Image Super Resolution with extreme parameter efficiency at the cost of per-dataset generalizeability. FREDSR integrates fast Fourier transformation, residual prediction, diffusive discriminators, etc to achieve strong performance in comparisons to other models on the UHDSR4K dataset for Single Image 3x Super Resolution from 360p and 720p with only 37000 parameters. The model follows the characteristics of the given dataset, resulting in lower generalizeability but higher performance on tasks such as real time up-scaling.",
+    "authors": [
+      "Kyoungwan Woo",
+      "Achyuta Rajaram"
+    ],
+    "year": 2022,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2211.16678v1",
+    "keywords": [
+      "diffusion super-resolution",
+      "single image super-resolution"
+    ],
+    "categories": [
+      "cs.CV",
+      "eess.IV"
+    ]
+  },
+  {
+    "id": "paper_004",
+    "arxiv_id": "2409.19589v1",
+    "title": "Effective Diffusion Transformer Architecture for Image Super-Resolution",
+    "abstract": "Recent advances indicate that diffusion models hold great promise in image super-resolution. While the latest methods are primarily based on latent diffusion models with convolutional neural networks, there are few attempts to explore transformers, which have demonstrated remarkable performance in image generation. In this work, we design an effective diffusion transformer for image super-resolution (DiT-SR) that achieves the visual quality of prior-based methods, but through a training-from-scratch manner. In practice, DiT-SR leverages an overall U-shaped architecture, and adopts a uniform isotropic design for all the transformer blocks across different stages. The former facilitates multi-scale hierarchical feature extraction, while the latter reallocates the computational resources to critical layers to further enhance performance. Moreover, we thoroughly analyze the limitation of the widely used AdaLN, and present a frequency-adaptive time-step conditioning module, enhancing the model's capacity to process distinct frequency information at different time steps. Extensive experiments demonstrate that DiT-SR outperforms the existing training-from-scratch diffusion-based SR methods significantly, and even beats some of the prior-based methods on pretrained Stable Diffusion, proving the superiority of diffusion transformer in image super-resolution.",
+    "authors": [
+      "Kun Cheng",
+      "Lei Yu",
+      "Zhijun Tu",
+      "Xiao He",
+      "Liyu Chen",
+      "Yong Guo",
+      "Mingrui Zhu",
+      "Nannan Wang",
+      "Xinbo Gao",
+      "Jie Hu"
+    ],
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2409.19589v1",
+    "keywords": [
+      "diffusion super-resolution"
+    ],
+    "categories": [
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "paper_005",
+    "arxiv_id": "2410.17966v3",
+    "title": "A Wavelet Diffusion GAN for Image Super-Resolution",
+    "abstract": "In recent years, diffusion models have emerged as a superior alternative to generative adversarial networks (GANs) for high-fidelity image generation, with wide applications in text-to-image generation, image-to-image translation, and super-resolution. However, their real-time feasibility is hindered by slow training and inference speeds. This study addresses this challenge by proposing a wavelet-based conditional Diffusion GAN scheme for Single-Image Super-Resolution (SISR). Our approach utilizes the diffusion GAN paradigm to reduce the timesteps required by the reverse diffusion process and the Discrete Wavelet Transform (DWT) to achieve dimensionality reduction, decreasing training and inference times significantly. The results of an experimental validation on the CelebA-HQ dataset confirm the effectiveness of our proposed scheme. Our approach outperforms other state-of-the-art methodologies successfully ensuring high-fidelity output while overcoming inherent drawbacks associated with diffusion models in time-sensitive applications. The code is available at https://www.github.com/aloilor/WaDiGAN-SR",
+    "authors": [
+      "Lorenzo Aloisi",
+      "Luigi Sigillo",
+      "Aurelio Uncini",
+      "Danilo Comminiello"
+    ],
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2410.17966v3",
+    "keywords": [
+      "diffusion super-resolution"
+    ],
+    "categories": [
+      "eess.IV",
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "paper_006",
+    "arxiv_id": "2312.08886v2",
+    "title": "Diffusion-based Blind Text Image Super-Resolution",
+    "abstract": "Recovering degraded low-resolution text images is challenging, especially for Chinese text images with complex strokes and severe degradation in real-world scenarios. Ensuring both text fidelity and style realness is crucial for high-quality text image super-resolution. Recently, diffusion models have achieved great success in natural image synthesis and restoration due to their powerful data distribution modeling abilities and data generation capabilities. In this work, we propose an Image Diffusion Model (IDM) to restore text images with realistic styles. For diffusion models, they are not only suitable for modeling realistic image distribution but also appropriate for learning text distribution. Since text prior is important to guarantee the correctness of the restored text structure according to existing arts, we also propose a Text Diffusion Model (TDM) for text recognition which can guide IDM to generate text images with correct structures. We further propose a Mixture of Multi-modality module (MoM) to make these two diffusion models cooperate with each other in all the diffusion steps. Extensive experiments on synthetic and real-world datasets demonstrate that our Diffusion-based Blind Text Image Super-Resolution (DiffTSR) can restore text images with more accurate text structures as well as more realistic appearances simultaneously.",
+    "authors": [
+      "Yuzhe Zhang",
+      "Jiawei Zhang",
+      "Hao Li",
+      "Zhouxia Wang",
+      "Luwei Hou",
+      "Dongqing Zou",
+      "Liheng Bian"
+    ],
+    "year": 2023,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2312.08886v2",
+    "keywords": [
+      "diffusion super-resolution"
+    ],
+    "categories": [
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "paper_007",
+    "arxiv_id": "2307.11926v1",
+    "title": "PartDiff: Image Super-resolution with Partial Diffusion Models",
+    "abstract": "Denoising diffusion probabilistic models (DDPMs) have achieved impressive performance on various image generation tasks, including image super-resolution. By learning to reverse the process of gradually diffusing the data distribution into Gaussian noise, DDPMs generate new data by iteratively denoising from random noise. Despite their impressive performance, diffusion-based generative models suffer from high computational costs due to the large number of denoising steps.In this paper, we first observed that the intermediate latent states gradually converge and become indistinguishable when diffusing a pair of low- and high-resolution images. This observation inspired us to propose the Partial Diffusion Model (PartDiff), which diffuses the image to an intermediate latent state instead of pure random noise, where the intermediate latent state is approximated by the latent of diffusing the low-resolution image. During generation, Partial Diffusion Models start denoising from the intermediate distribution and perform only a part of the denoising steps. Additionally, to mitigate the error caused by the approximation, we introduce \"latent alignment\", which aligns the latent between low- and high-resolution images during training. Experiments on both magnetic resonance imaging (MRI) and natural images show that, compared to plain diffusion-based super-resolution methods, Partial Diffusion Models significantly reduce the number of denoising steps without sacrificing the quality of generation.",
+    "authors": [
+      "Kai Zhao",
+      "Alex Ling Yu Hung",
+      "Kaifeng Pang",
+      "Haoxin Zheng",
+      "Kyunghyun Sung"
+    ],
+    "year": 2023,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2307.11926v1",
+    "keywords": [
+      "diffusion super-resolution"
+    ],
+    "categories": [
+      "eess.IV",
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "paper_008",
+    "arxiv_id": "2404.10688v1",
+    "title": "Efficient Conditional Diffusion Model with Probability Flow Sampling for Image Super-resolution",
+    "abstract": "Image super-resolution is a fundamentally ill-posed problem because multiple valid high-resolution images exist for one low-resolution image. Super-resolution methods based on diffusion probabilistic models can deal with the ill-posed nature by learning the distribution of high-resolution images conditioned on low-resolution images, avoiding the problem of blurry images in PSNR-oriented methods. However, existing diffusion-based super-resolution methods have high time consumption with the use of iterative sampling, while the quality and consistency of generated images are less than ideal due to problems like color shifting. In this paper, we propose Efficient Conditional Diffusion Model with Probability Flow Sampling (ECDP) for image super-resolution. To reduce the time consumption, we design a continuous-time conditional diffusion model for image super-resolution, which enables the use of probability flow sampling for efficient generation. Additionally, to improve the consistency of generated images, we propose a hybrid parametrization for the denoiser network, which interpolates between the data-predicting parametrization and the noise-predicting parametrization for different noise scales. Moreover, we design an image quality loss as a complement to the score matching loss of diffusion models, further improving the consistency and quality of super-resolution. Extensive experiments on DIV2K, ImageNet, and CelebA demonstrate that our method achieves higher super-resolution quality than existing diffusion-based image super-resolution methods while having lower time consumption. Our code is available at https://github.com/Yuan-Yutao/ECDP.",
+    "authors": [
+      "Yutao Yuan",
+      "Chun Yuan"
+    ],
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2404.10688v1",
+    "keywords": [
+      "diffusion super-resolution"
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ]
+  },
+  {
+    "id": "paper_009",
+    "arxiv_id": "2411.13383v2",
+    "title": "Adversarial Diffusion Compression for Real-World Image Super-Resolution",
+    "abstract": "Real-world image super-resolution (Real-ISR) aims to reconstruct high-resolution images from low-resolution inputs degraded by complex, unknown processes. While many Stable Diffusion (SD)-based Real-ISR methods have achieved remarkable success, their slow, multi-step inference hinders practical deployment. Recent SD-based one-step networks like OSEDiff and S3Diff alleviate this issue but still incur high computational costs due to their reliance on large pretrained SD models. This paper proposes a novel Real-ISR method, AdcSR, by distilling the one-step diffusion network OSEDiff into a streamlined diffusion-GAN model under our Adversarial Diffusion Compression (ADC) framework. We meticulously examine the modules of OSEDiff, categorizing them into two types: (1) Removable (VAE encoder, prompt extractor, text encoder, etc.) and (2) Prunable (denoising UNet and VAE decoder). Since direct removal and pruning can degrade the model's generation capability, we pretrain our pruned VAE decoder to restore its ability to decode images and employ adversarial distillation to compensate for performance loss. This ADC-based diffusion-GAN hybrid design effectively reduces complexity by 73% in inference time, 78% in computation, and 74% in parameters, while preserving the model's generation capability. Experiments manifest that our proposed AdcSR achieves competitive recovery quality on both synthetic and real-world datasets, offering up to 9.3$\\times$ speedup over previous one-step diffusion-based methods. Code and models are available at https://github.com/Guaishou74851/AdcSR.",
+    "authors": [
+      "Bin Chen",
+      "Gehui Li",
+      "Rongyuan Wu",
+      "Xindong Zhang",
+      "Jie Chen",
+      "Jian Zhang",
+      "Lei Zhang"
+    ],
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2411.13383v2",
+    "keywords": [
+      "diffusion super-resolution"
+    ],
+    "categories": [
+      "eess.IV",
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "paper_010",
+    "arxiv_id": "2506.07813v1",
+    "title": "Self-Cascaded Diffusion Models for Arbitrary-Scale Image Super-Resolution",
+    "abstract": "Arbitrary-scale image super-resolution aims to upsample images to any desired resolution, offering greater flexibility than traditional fixed-scale super-resolution. Recent approaches in this domain utilize regression-based or generative models, but many of them are a single-stage upsampling process, which may be challenging to learn across a wide, continuous distribution of scaling factors. Progressive upsampling strategies have shown promise in mitigating this issue, yet their integration with diffusion models for flexible upscaling remains underexplored. Here, we present CasArbi, a novel self-cascaded diffusion framework for arbitrary-scale image super-resolution. CasArbi meets the varying scaling demands by breaking them down into smaller sequential factors and progressively enhancing the image resolution at each step with seamless transitions for arbitrary scales. Our novel coordinate-guided residual diffusion model allows for the learning of continuous image representations while enabling efficient diffusion sampling. Extensive experiments demonstrate that our CasArbi outperforms prior arts in both perceptual and distortion performance metrics across diverse arbitrary-scale super-resolution benchmarks.",
+    "authors": [
+      "Junseo Bang",
+      "Joonhee Lee",
+      "Kyeonghyun Lee",
+      "Haechang Lee",
+      "Dong Un Kang",
+      "Se Young Chun"
+    ],
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2506.07813v1",
+    "keywords": [
+      "diffusion super-resolution"
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ]
+  },
+  {
+    "id": "paper_011",
+    "arxiv_id": "2303.08714v3",
+    "title": "ResDiff: Combining CNN and Diffusion Model for Image Super-Resolution",
+    "abstract": "Adapting the Diffusion Probabilistic Model (DPM) for direct image super-resolution is wasteful, given that a simple Convolutional Neural Network (CNN) can recover the main low-frequency content. Therefore, we present ResDiff, a novel Diffusion Probabilistic Model based on Residual structure for Single Image Super-Resolution (SISR). ResDiff utilizes a combination of a CNN, which restores primary low-frequency components, and a DPM, which predicts the residual between the ground-truth image and the CNN predicted image. In contrast to the common diffusion-based methods that directly use LR images to guide the noise towards HR space, ResDiff utilizes the CNN's initial prediction to direct the noise towards the residual space between HR space and CNN-predicted space, which not only accelerates the generation process but also acquires superior sample quality. Additionally, a frequency-domain-based loss function for CNN is introduced to facilitate its restoration, and a frequency-domain guided diffusion is designed for DPM on behalf of predicting high-frequency details. The extensive experiments on multiple benchmark datasets demonstrate that ResDiff outperforms previous diffusion based methods in terms of shorter model convergence time, superior generation quality, and more diverse samples.",
+    "authors": [
+      "Shuyao Shang",
+      "Zhengyang Shan",
+      "Guangxing Liu",
+      "LunQian Wang",
+      "XingHua Wang",
+      "Zekai Zhang",
+      "Jinglin Zhang"
+    ],
+    "year": 2023,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2303.08714v3",
+    "keywords": [
+      "diffusion super-resolution"
+    ],
+    "categories": [
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "paper_012",
+    "arxiv_id": "2501.09054v3",
+    "title": "NeurOp-Diff:Continuous Remote Sensing Image Super-Resolution via Neural Operator Diffusion",
+    "abstract": "Most publicly accessible remote sensing data suffer from low resolution, limiting their practical applications. To address this, we propose a diffusion model guided by neural operators for continuous remote sensing image super-resolution (NeurOp-Diff). Neural operators are used to learn resolution representations at arbitrary scales, encoding low-resolution (LR) images into high-dimensional features, which are then used as prior conditions to guide the diffusion model for denoising. This effectively addresses the artifacts and excessive smoothing issues present in existing super-resolution (SR) methods, enabling the generation of high-quality, continuous super-resolution images. Specifically, we adjust the super-resolution scale by a scaling factor s, allowing the model to adapt to different super-resolution magnifications. Furthermore, experiments on multiple datasets demonstrate the effectiveness of NeurOp-Diff. Our code is available at https://github.com/zerono000/NeurOp-Diff.",
+    "authors": [
+      "Zihao Xu",
+      "Yuzhi Tang",
+      "Bowen Xu",
+      "Qingquan Li"
+    ],
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2501.09054v3",
+    "keywords": [
+      "diffusion super-resolution"
+    ],
+    "categories": [
+      "eess.IV",
+      "cs.GR"
+    ]
+  },
+  {
+    "id": "paper_013",
+    "arxiv_id": "2305.11403v5",
+    "title": "Efficient Mixed Transformer for Single Image Super-Resolution",
+    "abstract": "Recently, Transformer-based methods have achieved impressive results in single image super-resolution (SISR). However, the lack of locality mechanism and high complexity limit their application in the field of super-resolution (SR). To solve these problems, we propose a new method, Efficient Mixed Transformer (EMT) in this study. Specifically, we propose the Mixed Transformer Block (MTB), consisting of multiple consecutive transformer layers, in some of which the Pixel Mixer (PM) is used to replace the Self-Attention (SA). PM can enhance the local knowledge aggregation with pixel shifting operations. At the same time, no additional complexity is introduced as PM has no parameters and floating-point operations. Moreover, we employ striped window for SA (SWSA) to gain an efficient global dependency modelling by utilizing image anisotropy. Experimental results show that EMT outperforms the existing methods on benchmark dataset and achieved state-of-the-art performance. The Code is available at https://github.com/Fried-Rice-Lab/FriedRiceLab.",
+    "authors": [
+      "Ling Zheng",
+      "Jinchen Zhu",
+      "Jinpeng Shi",
+      "Shizhuang Weng"
+    ],
+    "year": 2023,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2305.11403v5",
+    "keywords": [
+      "transformer super-resolution"
+    ],
+    "categories": [
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "paper_014",
+    "arxiv_id": "2403.06536v1",
+    "title": "Multi-Scale Implicit Transformer with Re-parameterize for Arbitrary-Scale Super-Resolution",
+    "abstract": "Recently, the methods based on implicit neural representations have shown excellent capabilities for arbitrary-scale super-resolution (ASSR). Although these methods represent the features of an image by generating latent codes, these latent codes are difficult to adapt for different magnification factors of super-resolution, which seriously affects their performance. Addressing this, we design Multi-Scale Implicit Transformer (MSIT), consisting of an Multi-scale Neural Operator (MSNO) and Multi-Scale Self-Attention (MSSA). Among them, MSNO obtains multi-scale latent codes through feature enhancement, multi-scale characteristics extraction, and multi-scale characteristics merging. MSSA further enhances the multi-scale characteristics of latent codes, resulting in better performance. Furthermore, to improve the performance of network, we propose the Re-Interaction Module (RIM) combined with the cumulative training strategy to improve the diversity of learned information for the network. We have systematically introduced multi-scale characteristics for the first time in ASSR, extensive experiments are performed to validate the effectiveness of MSIT, and our method achieves state-of-the-art performance in arbitrary super-resolution tasks.",
+    "authors": [
+      "Jinchen Zhu",
+      "Mingjian Zhang",
+      "Ling Zheng",
+      "Shizhuang Weng"
+    ],
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2403.06536v1",
+    "keywords": [
+      "transformer super-resolution"
+    ],
+    "categories": [
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "paper_015",
+    "arxiv_id": "2301.09869v2",
+    "title": "Image Super-Resolution using Efficient Striped Window Transformer",
+    "abstract": "Transformers have achieved remarkable results in single-image super-resolution (SR). However, the challenge of balancing model performance and complexity has hindered their application in lightweight SR (LSR). To tackle this challenge, we propose an efficient striped window transformer (ESWT). We revisit the normalization layer in the transformer and design a concise and efficient transformer structure to build the ESWT. Furthermore, we introduce a striped window mechanism to model long-term dependencies more efficiently. To fully exploit the potential of the ESWT, we propose a novel flexible window training strategy that can improve the performance of the ESWT without additional cost. Extensive experiments show that ESWT outperforms state-of-the-art LSR transformers, and achieves a better trade-off between model performance and complexity. The ESWT requires fewer parameters, incurs faster inference, smaller FLOPs, and less memory consumption, making it a promising solution for LSR.",
+    "authors": [
+      "Jinpeng Shi",
+      "Hui Li",
+      "Tianle Liu",
+      "Yulong Liu",
+      "Mingjian Zhang",
+      "Jinchen Zhu",
+      "Ling Zheng",
+      "Shizhuang Weng"
+    ],
+    "year": 2023,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2301.09869v2",
+    "keywords": [
+      "transformer super-resolution"
+    ],
+    "categories": [
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "paper_016",
+    "arxiv_id": "2103.13634v2",
+    "title": "Asymmetric CNN for image super-resolution",
+    "abstract": "Deep convolutional neural networks (CNNs) have been widely applied for low-level vision over the past five years. According to nature of different applications, designing appropriate CNN architectures is developed. However, customized architectures gather different features via treating all pixel points as equal to improve the performance of given application, which ignores the effects of local power pixel points and results in low training efficiency. In this paper, we propose an asymmetric CNN (ACNet) comprising an asymmetric block (AB), a memory enhancement block (MEB) and a high-frequency feature enhancement block (HFFEB) for image super-resolution. The AB utilizes one-dimensional asymmetric convolutions to intensify the square convolution kernels in horizontal and vertical directions for promoting the influences of local salient features for SISR. The MEB fuses all hierarchical low-frequency features from the AB via residual learning (RL) technique to resolve the long-term dependency problem and transforms obtained low-frequency features into high-frequency features. The HFFEB exploits low- and high-frequency features to obtain more robust super-resolution features and address excessive feature enhancement problem. Addditionally, it also takes charge of reconstructing a high-resolution (HR) image. Extensive experiments show that our ACNet can effectively address single image super-resolution (SISR), blind SISR and blind SISR of blind noise problems. The code of the ACNet is shown at https://github.com/hellloxiaotian/ACNet.",
+    "authors": [
+      "Chunwei Tian",
+      "Yong Xu",
+      "Wangmeng Zuo",
+      "Chia-Wen Lin",
+      "David Zhang"
+    ],
+    "year": 2021,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2103.13634v2",
+    "keywords": [
+      "transformer super-resolution"
+    ],
+    "categories": [
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "paper_017",
+    "arxiv_id": "2204.08332v2",
+    "title": "BSRT: Improving Burst Super-Resolution with Swin Transformer and Flow-Guided Deformable Alignment",
+    "abstract": "This work addresses the Burst Super-Resolution (BurstSR) task using a new architecture, which requires restoring a high-quality image from a sequence of noisy, misaligned, and low-resolution RAW bursts. To overcome the challenges in BurstSR, we propose a Burst Super-Resolution Transformer (BSRT), which can significantly improve the capability of extracting inter-frame information and reconstruction. To achieve this goal, we propose a Pyramid Flow-Guided Deformable Convolution Network (Pyramid FG-DCN) and incorporate Swin Transformer Blocks and Groups as our main backbone. More specifically, we combine optical flows and deformable convolutions, hence our BSRT can handle misalignment and aggregate the potential texture information in multi-frames more efficiently. In addition, our Transformer-based structure can capture long-range dependency to further improve the performance. The evaluation on both synthetic and real-world tracks demonstrates that our approach achieves a new state-of-the-art in BurstSR task. Further, our BSRT wins the championship in the NTIRE2022 Burst Super-Resolution Challenge.",
+    "authors": [
+      "Ziwei Luo",
+      "Youwei Li",
+      "Shen Cheng",
+      "Lei Yu",
+      "Qi Wu",
+      "Zhihong Wen",
+      "Haoqiang Fan",
+      "Jian Sun",
+      "Shuaicheng Liu"
+    ],
+    "year": 2022,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2204.08332v2",
+    "keywords": [
+      "transformer super-resolution"
+    ],
+    "categories": [
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "paper_018",
+    "arxiv_id": "2404.11273v1",
+    "title": "Training Transformer Models by Wavelet Losses Improves Quantitative and Visual Performance in Single Image Super-Resolution",
+    "abstract": "Transformer-based models have achieved remarkable results in low-level vision tasks including image super-resolution (SR). However, early Transformer-based approaches that rely on self-attention within non-overlapping windows encounter challenges in acquiring global information. To activate more input pixels globally, hybrid attention models have been proposed. Moreover, training by solely minimizing pixel-wise RGB losses, such as L1, have been found inadequate for capturing essential high-frequency details. This paper presents two contributions: i) We introduce convolutional non-local sparse attention (NLSA) blocks to extend the hybrid transformer architecture in order to further enhance its receptive field. ii) We employ wavelet losses to train Transformer models to improve quantitative and subjective performance. While wavelet losses have been explored previously, showing their power in training Transformer-based SR models is novel. Our experimental results demonstrate that the proposed model provides state-of-the-art PSNR results as well as superior visual performance across various benchmark datasets.",
+    "authors": [
+      "Cansu Korkmaz",
+      "A. Murat Tekalp"
+    ],
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2404.11273v1",
+    "keywords": [
+      "transformer super-resolution"
+    ],
+    "categories": [
+      "eess.IV",
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "paper_019",
+    "arxiv_id": "2404.00722v5",
+    "title": "DRCT: Saving Image Super-resolution away from Information Bottleneck",
+    "abstract": "In recent years, Vision Transformer-based approaches for low-level vision tasks have achieved widespread success. Unlike CNN-based models, Transformers are more adept at capturing long-range dependencies, enabling the reconstruction of images utilizing non-local information. In the domain of super-resolution, Swin-transformer-based models have become mainstream due to their capability of global spatial information modeling and their shifting-window attention mechanism that facilitates the interchange of information between different windows. Many researchers have enhanced model performance by expanding the receptive fields or designing meticulous networks, yielding commendable results. However, we observed that it is a general phenomenon for the feature map intensity to be abruptly suppressed to small values towards the network's end. This implies an information bottleneck and a diminishment of spatial information, implicitly limiting the model's potential. To address this, we propose the Dense-residual-connected Transformer (DRCT), aimed at mitigating the loss of spatial information and stabilizing the information flow through dense-residual connections between layers, thereby unleashing the model's potential and saving the model away from information bottleneck. Experiment results indicate that our approach surpasses state-of-the-art methods on benchmark datasets and performs commendably at the NTIRE-2024 Image Super-Resolution (x4) Challenge. Our source code is available at https://github.com/ming053l/DRCT",
+    "authors": [
+      "Chih-Chung Hsu",
+      "Chia-Ming Lee",
+      "Yi-Shiuan Chou"
+    ],
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2404.00722v5",
+    "keywords": [
+      "transformer super-resolution"
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ]
+  },
+  {
+    "id": "paper_020",
+    "arxiv_id": "1809.04783v2",
+    "title": "Generative adversarial network-based image super-resolution using perceptual content losses",
+    "abstract": "In this paper, we propose a deep generative adversarial network for super-resolution considering the trade-off between perception and distortion. Based on good performance of a recently developed model for super-resolution, i.e., deep residual network using enhanced upscale modules (EUSR), the proposed model is trained to improve perceptual performance with only slight increase of distortion. For this purpose, together with the conventional content loss, i.e., reconstruction loss such as L1 or L2, we consider additional losses in the training phase, which are the discrete cosine transform coefficients loss and differential content loss. These consider perceptual part in the content loss, i.e., consideration of proper high frequency components is helpful for the trade-off problem in super-resolution. The experimental results show that our proposed model has good performance for both perception and distortion, and is effective in perceptual super-resolution applications.",
+    "authors": [
+      "Manri Cheon",
+      "Jun-Hyuk Kim",
+      "Jun-Ho Choi",
+      "Jong-Seok Lee"
+    ],
+    "year": 2018,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/1809.04783v2",
+    "keywords": [
+      "transformer super-resolution"
+    ],
+    "categories": [
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "paper_021",
+    "arxiv_id": "2211.16776v1",
+    "title": "From Coarse to Fine: Hierarchical Pixel Integration for Lightweight Image Super-Resolution",
+    "abstract": "Image super-resolution (SR) serves as a fundamental tool for the processing and transmission of multimedia data. Recently, Transformer-based models have achieved competitive performances in image SR. They divide images into fixed-size patches and apply self-attention on these patches to model long-range dependencies among pixels. However, this architecture design is originated for high-level vision tasks, which lacks design guideline from SR knowledge. In this paper, we aim to design a new attention block whose insights are from the interpretation of Local Attribution Map (LAM) for SR networks. Specifically, LAM presents a hierarchical importance map where the most important pixels are located in a fine area of a patch and some less important pixels are spread in a coarse area of the whole image. To access pixels in the coarse area, instead of using a very large patch size, we propose a lightweight Global Pixel Access (GPA) module that applies cross-attention with the most similar patch in an image. In the fine area, we use an Intra-Patch Self-Attention (IPSA) module to model long-range pixel dependencies in a local patch, and then a $3\\times3$ convolution is applied to process the finest details. In addition, a Cascaded Patch Division (CPD) strategy is proposed to enhance perceptual quality of recovered images. Extensive experiments suggest that our method outperforms state-of-the-art lightweight SR methods by a large margin. Code is available at https://github.com/passerer/HPINet.",
+    "authors": [
+      "Jie Liu",
+      "Chao Chen",
+      "Jie Tang",
+      "Gangshan Wu"
+    ],
+    "year": 2022,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2211.16776v1",
+    "keywords": [
+      "transformer super-resolution"
+    ],
+    "categories": [
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "paper_022",
+    "arxiv_id": "2502.12570v1",
+    "title": "GVTNet: Graph Vision Transformer For Face Super-Resolution",
+    "abstract": "Recent advances in face super-resolution research have utilized the Transformer architecture. This method processes the input image into a series of small patches. However, because of the strong correlation between different facial components in facial images. When it comes to super-resolution of low-resolution images, existing algorithms cannot handle the relationships between patches well, resulting in distorted facial components in the super-resolution results. To solve the problem, we propose a transformer architecture based on graph neural networks called graph vision transformer network. We treat each patch as a graph node and establish an adjacency matrix based on the information between patches. In this way, the patch only interacts between neighboring patches, further processing the relationship of facial components. Quantitative and visualization experiments have underscored the superiority of our algorithm over state-of-the-art techniques. Through detailed comparisons, we have demonstrated that our algorithm possesses more advanced super-resolution capabilities, particularly in enhancing facial components. The PyTorch code is available at https://github.com/continueyang/GVTNet",
+    "authors": [
+      "Chao Yang",
+      "Yong Fan",
+      "Cheng Lu",
+      "Minghao Yuan",
+      "Zhijing Yang"
+    ],
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2502.12570v1",
+    "keywords": [
+      "transformer super-resolution"
+    ],
+    "categories": [
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "paper_023",
+    "arxiv_id": "2108.11084v3",
+    "title": "Transformer for Single Image Super-Resolution",
+    "abstract": "Single image super-resolution (SISR) has witnessed great strides with the development of deep learning. However, most existing studies focus on building more complex networks with a massive number of layers. Recently, more and more researchers start to explore the application of Transformer in computer vision tasks. However, the heavy computational cost and high GPU memory occupation of the vision Transformer cannot be ignored. In this paper, we propose a novel Efficient Super-Resolution Transformer (ESRT) for SISR. ESRT is a hybrid model, which consists of a Lightweight CNN Backbone (LCB) and a Lightweight Transformer Backbone (LTB). Among them, LCB can dynamically adjust the size of the feature map to extract deep features with a low computational cost. LTB is composed of a series of Efficient Transformers (ET), which occupies a small GPU memory occupation, thanks to the specially designed Efficient Multi-Head Attention (EMHA). Extensive experiments show that ESRT achieves competitive results with low computational costs. Compared with the original Transformer which occupies 16,057M GPU memory, ESRT only occupies 4,191M GPU memory. All codes are available at https://github.com/luissen/ESRT.",
+    "authors": [
+      "Zhisheng Lu",
+      "Juncheng Li",
+      "Hong Liu",
+      "Chaoyan Huang",
+      "Linlin Zhang",
+      "Tieyong Zeng"
+    ],
+    "year": 2021,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2108.11084v3",
+    "keywords": [
+      "transformer super-resolution"
+    ],
+    "categories": [
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "paper_024",
+    "arxiv_id": "2508.17708v1",
+    "title": "CATformer: Contrastive Adversarial Transformer for Image Super-Resolution",
+    "abstract": "Super-resolution remains a promising technique to enhance the quality of low-resolution images. This study introduces CATformer (Contrastive Adversarial Transformer), a novel neural network integrating diffusion-inspired feature refinement with adversarial and contrastive learning. CATformer employs a dual-branch architecture combining a primary diffusion-inspired transformer, which progressively refines latent representations, with an auxiliary transformer branch designed to enhance robustness to noise through learned latent contrasts. These complementary representations are fused and decoded using deep Residual-in-Residual Dense Blocks for enhanced reconstruction quality. Extensive experiments on benchmark datasets demonstrate that CATformer outperforms recent transformer-based and diffusion-inspired methods both in efficiency and visual image quality. This work bridges the performance gap among transformer-, diffusion-, and GAN-based methods, laying a foundation for practical applications of diffusion-inspired transformers in super-resolution.",
+    "authors": [
+      "Qinyi Tian",
+      "Spence Cox",
+      "Laura E. Dalton"
+    ],
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2508.17708v1",
+    "keywords": [
+      "transformer super-resolution"
+    ],
+    "categories": [
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "paper_025",
+    "arxiv_id": "0708.3336v1",
+    "title": "Far-field fluorescence microscopy beyond the diffraction limit: Fluorescence imaging with ultrahigh resolution",
+    "abstract": "Fluorescence microscopy is an important and extensively utilised tool for imaging biological systems. However, the image resolution that can be obtained has a limit as defined through the laws of diffraction. Demand for improved resolution has stimulated research into developing methods to image beyond the diffraction limit based on far-field fluorescence microscopy techniques. Rapid progress is being made in this area of science with methods emerging that enable fluorescence imaging in the far-field to possess a resolution well beyond the diffraction limit. This review outlines developments in far-field fluorescence methods which enable ultrahigh resolution imaging and application of these techniques to biology. Future possible trends and directions in far-field fluorescence imaging with ultrahigh resolution are also outlined.",
+    "authors": [
+      "James H. Rice"
+    ],
+    "year": 2007,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/0708.3336v1",
+    "keywords": [
+      "fluorescence microscopy super-resolution"
+    ],
+    "categories": [
+      "physics.bio-ph"
+    ]
+  },
+  {
+    "id": "paper_026",
+    "arxiv_id": "1801.03201v1",
+    "title": "Super-resolution fluorescence microscopy by stepwise optical saturation",
+    "abstract": "Super-resolution fluorescence microscopy is an important tool in biomedical research for its ability to discern features smaller than the diffraction limit. However, due to its difficult implementation and high cost, the universal application of super-resolution microscopy is not feasible. In this paper, we propose and demonstrate a new kind of super-resolution fluorescence microscopy that can be easily implemented and requires neither additional hardware nor complex post-processing. The microscopy is based on the principle of stepwise optical saturation (SOS), where $M$ steps of raw fluorescence images are linearly combined to generate an image with a $\\sqrt{M}$-fold increase in resolution compared with conventional diffraction-limited images. For example, linearly combining (scaling and subtracting) two images obtained at regular powers extends resolution by a factor of $1.4$ beyond the diffraction limit. The resolution improvement in SOS microscopy is theoretically infinite but practically is limited by the signal-to-noise ratio. We perform simulations and experimentally demonstrate super-resolution microscopy with both one-photon (confocal) and multiphoton excitation fluorescence. We show that with the multiphoton modality, the SOS microscopy can provide super-resolution imaging deep in scattering samples.",
+    "authors": [
+      "Yide Zhang",
+      "Prakash D. Nallathamby",
+      "Genevieve D. Vigil",
+      "Aamir A. Khan",
+      "Devon E. Mason",
+      "Joel D. Boerckel",
+      "Ryan K. Roeder",
+      "Scott S. Howard"
+    ],
+    "year": 2018,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/1801.03201v1",
+    "keywords": [
+      "fluorescence microscopy super-resolution"
+    ],
+    "categories": [
+      "physics.optics",
+      "physics.bio-ph"
+    ]
+  },
+  {
+    "id": "paper_027",
+    "arxiv_id": "2505.13293v3",
+    "title": "Calibration-free single-frame super-resolution fluorescence microscopy",
+    "abstract": "Molecular fluorescence microscopy is a leading approach to super-resolution and nanoscale imaging in life and material sciences. However, super-resolution fluorescence microscopy is often bottlenecked by system-specific calibrations and long acquisitions of sparsely blinking molecules. We present a deep-learning approach that reconstructs super-resolved images directly from a single diffraction-limited camera frame. The model is trained exclusively on synthetic data encompassing a wide range of optical and sample parameters, enabling robust generalization across microscopes and experimental conditions. Applied to dense terrylene samples with 150 ms acquisition time, our method significantly reduces reconstruction error compared to Richardson-Lucy deconvolution and ThunderSTORM multi-emitter fitting. The results confirm the ability to resolve emitters separated by 35 nm at 580 nm wavelength, corresponding to sevenfold resolution improvement beyond the Rayleigh criterion. Furthermore, we demonstrate strong generalization ability of the developed model and its resilience across a broad range of noise levels, numerical apertures, and optical aberrations. By delivering unprecedented details from a single short camera exposure without prior information and calibration, our approach enables plug-and-play super-resolution imaging of fast, dense, or light-sensitive samples on standard wide-field setups.",
+    "authors": [
+      "Anežka Dostálová",
+      "Dominik Vašinka",
+      "Robert Stárek",
+      "Miroslav Ježek"
+    ],
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2505.13293v3",
+    "keywords": [
+      "fluorescence microscopy super-resolution"
+    ],
+    "categories": [
+      "physics.optics",
+      "quant-ph"
+    ]
+  },
+  {
+    "id": "paper_028",
+    "arxiv_id": "1611.09086v2",
+    "title": "Multiple Signal Classification Algorithm for super-resolution fluorescence microscopy",
+    "abstract": "Super-resolution microscopy is providing unprecedented insights into biology by resolving details much below the diffraction limit. State-of-the-art Single Molecule Localization Microscopy (SMLM) techniques for super-resolution are restricted by long acquisition and computational times, or the need of special fluorophores or chemical environments. Here, we propose a novel statistical super-resolution technique of wide-field fluorescence microscopy called MUltiple SIgnal Classification ALgorithm (MUSICAL) which has several advantages over SMLM techniques. MUSICAL provides resolution down to at least 50 nm, has low requirements on number of frames and excitation power and works even at high fluorophore concentrations. Further, it works with any fluorophore that exhibits blinking on the time scale of the recording. We compare imaging results of MUSICAL with SMLM and four contemporary statistical super-resolution methods for experiments of in-vitro actin filaments and datasets provided by independent research groups. Results show comparable or superior performance of MUSICAL. We also demonstrate super-resolution at time scales of 245 ms (using 49 frames at acquisition rate of 200 frames per second) in samples of live-cell microtubules and live-cell actin filaments.",
+    "authors": [
+      "Krishna Agarwal",
+      "Radek Macháň"
+    ],
+    "year": 2016,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/1611.09086v2",
+    "keywords": [
+      "fluorescence microscopy super-resolution"
+    ],
+    "categories": [
+      "q-bio.QM",
+      "physics.bio-ph",
+      "physics.optics"
+    ]
+  },
+  {
+    "id": "paper_029",
+    "arxiv_id": "2103.04989v1",
+    "title": "Deep learning-based super-resolution fluorescence microscopy on small datasets",
+    "abstract": "Fluorescence microscopy has enabled a dramatic development in modern biology by visualizing biological organisms with micrometer scale resolution. However, due to the diffraction limit, sub-micron/nanometer features are difficult to resolve. While various super-resolution techniques are developed to achieve nanometer-scale resolution, they often either require expensive optical setup or specialized fluorophores. In recent years, deep learning has shown the potentials to reduce the technical barrier and obtain super-resolution from diffraction-limited images. For accurate results, conventional deep learning techniques require thousands of images as a training dataset. Obtaining large datasets from biological samples is not often feasible due to the photobleaching of fluorophores, phototoxicity, and dynamic processes occurring within the organism. Therefore, achieving deep learning-based super-resolution using small datasets is challenging. We address this limitation with a new convolutional neural network-based approach that is successfully trained with small datasets and achieves super-resolution images. We captured 750 images in total from 15 different field-of-views as the training dataset to demonstrate the technique. In each FOV, a single target image is generated using the super-resolution radial fluctuation method. As expected, this small dataset failed to produce a usable model using traditional super-resolution architecture. However, using the new approach, a network can be trained to achieve super-resolution images from this small dataset. This deep learning model can be applied to other biomedical imaging modalities such as MRI and X-ray imaging, where obtaining large training datasets is challenging.",
+    "authors": [
+      "Varun Mannam",
+      "Yide Zhang",
+      "Xiaotong Yuan",
+      "Scott Howard"
+    ],
+    "year": 2021,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2103.04989v1",
+    "keywords": [
+      "fluorescence microscopy super-resolution"
+    ],
+    "categories": [
+      "eess.IV",
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "paper_030",
+    "arxiv_id": "2311.13897v1",
+    "title": "Super-resolution capacity of variance-based stochastic fluorescence microscopy",
+    "abstract": "Improving the resolution of fluorescence microscopy beyond the diffraction limit can be achievedby acquiring and processing multiple images of the sample under different illumination conditions.One of the simplest techniques, Random Illumination Microscopy (RIM), forms the super-resolvedimage from the variance of images obtained with random speckled illuminations. However, thevalidity of this process has not been fully theorized. In this work, we characterize mathematicallythe sample information contained in the variance of diffraction-limited speckled images as a functionof the statistical properties of the illuminations. We show that an unambiguous two-fold resolutiongain is obtained when the speckle correlation length coincides with the width of the observationpoint spread function. Last, we analyze the difference between the variance-based techniques usingrandom speckled illuminations (as in RIM) and those obtained using random fluorophore activation(as in Super-resolution Optical Fluctuation Imaging, SOFI).",
+    "authors": [
+      "Simon Labouesse",
+      "Jérôme Idier",
+      "Marc Allain",
+      "Guillaume Giroussens",
+      "Thomas Mangeat",
+      "Anne Sentenac"
+    ],
+    "year": 2023,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2311.13897v1",
+    "keywords": [
+      "fluorescence microscopy super-resolution"
+    ],
+    "categories": [
+      "physics.optics",
+      "stat.ME"
+    ]
+  },
+  {
+    "id": "paper_031",
+    "arxiv_id": "2104.09435v2",
+    "title": "Deep learning enables reference-free isotropic super-resolution for volumetric fluorescence microscopy",
+    "abstract": "Volumetric imaging by fluorescence microscopy is often limited by anisotropic spatial resolution from inferior axial resolution compared to the lateral resolution. To address this problem, here we present a deep-learning-enabled unsupervised super-resolution technique that enhances anisotropic images in volumetric fluorescence microscopy. In contrast to the existing deep learning approaches that require matched high-resolution target volume images, our method greatly reduces the effort to put into practice as the training of a network requires as little as a single 3D image stack, without a priori knowledge of the image formation process, registration of training data, or separate acquisition of target data. This is achieved based on the optimal transport driven cycle-consistent generative adversarial network that learns from an unpaired matching between high-resolution 2D images in lateral image plane and low-resolution 2D images in the other planes. Using fluorescence confocal microscopy and light-sheet microscopy, we demonstrate that the trained network not only enhances axial resolution, but also restores suppressed visual details between the imaging planes and removes imaging artifacts.",
+    "authors": [
+      "Hyoungjun Park",
+      "Myeongsu Na",
+      "Bumju Kim",
+      "Soohyun Park",
+      "Ki Hean Kim",
+      "Sunghoe Chang",
+      "Jong Chul Ye"
+    ],
+    "year": 2021,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2104.09435v2",
+    "keywords": [
+      "fluorescence microscopy super-resolution"
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG",
+      "stat.ML"
+    ]
+  },
+  {
+    "id": "paper_032",
+    "arxiv_id": "1805.07777v3",
+    "title": "DLBI: Deep learning guided Bayesian inference for structure reconstruction of super-resolution fluorescence microscopy",
+    "abstract": "Super-resolution fluorescence microscopy, with a resolution beyond the diffraction limit of light, has become an indispensable tool to directly visualize biological structures in living cells at a nanometer-scale resolution. Despite advances in high-density super-resolution fluorescent techniques, existing methods still have bottlenecks, including extremely long execution time, artificial thinning and thickening of structures, and lack of ability to capture latent structures. Here we propose a novel deep learning guided Bayesian inference approach, DLBI, for the time-series analysis of high-density fluorescent images. Our method combines the strength of deep learning and statistical inference, where deep learning captures the underlying distribution of the fluorophores that are consistent with the observed time-series fluorescent images by exploring local features and correlation along time-axis, and statistical inference further refines the ultrastructure extracted by deep learning and endues physical meaning to the final image. Comprehensive experimental results on both real and simulated datasets demonstrate that our method provides more accurate and realistic local patch and large-field reconstruction than the state-of-the-art method, the 3B analysis, while our method is more than two orders of magnitude faster. The main program is available at https://github.com/lykaust15/DLBI",
+    "authors": [
+      "Yu Li",
+      "Fan Xu",
+      "Fa Zhang",
+      "Pingyong Xu",
+      "Mingshu Zhang",
+      "Ming Fan",
+      "Lihua Li",
+      "Xin Gao",
+      "Renmin Han"
+    ],
+    "year": 2018,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/1805.07777v3",
+    "keywords": [
+      "fluorescence microscopy super-resolution"
+    ],
+    "categories": [
+      "cs.CV",
+      "stat.AP",
+      "stat.ML"
+    ]
+  },
+  {
+    "id": "paper_033",
+    "arxiv_id": "2503.02261v1",
+    "title": "Volume Tells: Dual Cycle-Consistent Diffusion for 3D Fluorescence Microscopy De-noising and Super-Resolution",
+    "abstract": "3D fluorescence microscopy is essential for understanding fundamental life processes through long-term live-cell imaging. However, due to inherent issues in imaging principles, it faces significant challenges including spatially varying noise and anisotropic resolution, where the axial resolution lags behind the lateral resolution up to 4.5 times. Meanwhile, laser power is kept low to maintain cell viability, leading to inaccessible low-noise and high-resolution paired ground truth (GT). To tackle these limitations, a dual Cycle-consistent Diffusion is proposed to effectively mine intra-volume imaging priors within 3D cell volumes in an unsupervised manner, i.e., Volume Tells (VTCD), achieving de-noising and super-resolution (SR) simultaneously. Specifically, a spatially iso-distributed denoiser is designed to exploit the noise distribution consistency between adjacent low-noise and high-noise regions within the 3D cell volume, suppressing the spatially varying noise. Then, in light of the structural consistency of the cell volume, a cross-plane global-propagation SR module propagates high-resolution details from the XY plane into adjacent regions in the XZ and YZ planes, progressively enhancing resolution across the entire 3D cell volume. Experimental results on 10 in vivo cellular dataset demonstrate high improvements in both denoising and super-resolution, with axial resolution enhanced from ~ 430 nm to ~ 90 nm.",
+    "authors": [
+      "Zelin Li",
+      "Chenwei Wang",
+      "Zhaoke Huang",
+      "Yiming MA",
+      "Cunmin Zhao",
+      "Zhongying Zhao",
+      "Hong Yan"
+    ],
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2503.02261v1",
+    "keywords": [
+      "fluorescence microscopy super-resolution"
+    ],
+    "categories": [
+      "eess.IV",
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "paper_034",
+    "arxiv_id": "2107.02281v1",
+    "title": "DeepCEL0 for 2D Single Molecule Localization in Fluorescence Microscopy",
+    "abstract": "In fluorescence microscopy, Single Molecule Localization Microscopy (SMLM) techniques aim at localizing with high precision high density fluorescent molecules by stochastically activating and imaging small subsets of blinking emitters. Super Resolution (SR) plays an important role in this field since it allows to go beyond the intrinsic light diffraction limit. In this work, we propose a deep learning-based algorithm for precise molecule localization of high density frames acquired by SMLM techniques whose $\\ell_{2}$-based loss function is regularized by positivity and $\\ell_{0}$-based constraints. The $\\ell_{0}$ is relaxed through its Continuous Exact $\\ell_{0}$ (CEL0) counterpart. The arising approach, named DeepCEL0, is parameter-free, more flexible, faster and provides more precise molecule localization maps if compared to the other state-of-the-art methods. We validate our approach on both simulated and real fluorescence microscopy data.",
+    "authors": [
+      "Pasquale Cascarano",
+      "Maria Colomba Comes",
+      "Andrea Sebastiani",
+      "Arianna Mencattini",
+      "Elena Loli Piccolomini",
+      "Eugenio Martinelli"
+    ],
+    "year": 2021,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2107.02281v1",
+    "keywords": [
+      "fluorescence microscopy super-resolution"
+    ],
+    "categories": [
+      "cs.LG",
+      "eess.IV",
+      "math.NA"
+    ]
+  },
+  {
+    "id": "paper_035",
+    "arxiv_id": "2406.09168v2",
+    "title": "SR-CACO-2: A Dataset for Confocal Fluorescence Microscopy Image Super-Resolution",
+    "abstract": "Confocal fluorescence microscopy is one of the most accessible and widely used imaging techniques for the study of biological processes at the cellular and subcellular levels. Scanning confocal microscopy allows the capture of high-quality images from thick three-dimensional (3D) samples, yet suffers from well-known limitations such as photobleaching and phototoxicity of specimens caused by intense light exposure, limiting its applications. Cellular damage can be alleviated by changing imaging parameters to reduce light exposure, often at the expense of image quality. Machine/deep learning methods for single-image super-resolution (SISR) can be applied to restore image quality by upscaling lower-resolution (LR) images to yield high-resolution images (HR). These SISR methods have been successfully applied to photo-realistic images due partly to the abundance of publicly available data. In contrast, the lack of publicly available data partly limits their application and success in scanning confocal microscopy. In this paper, we introduce a large scanning confocal microscopy dataset named SR-CACO-2 that is comprised of low- and high-resolution image pairs marked for three different fluorescent markers. It allows the evaluation of performance of SISR methods on three different upscaling levels (X2, X4, X8). SR-CACO-2 contains the human epithelial cell line Caco-2 (ATCC HTB-37), and it is composed of 2,200 unique images, captured with four resolutions and three markers, forming 9,937 image patches for SISR methods. We provide benchmarking results for 16 state-of-the-art methods of the main SISR families. Results show that these methods have limited success in producing high-resolution textures. The dataset is freely accessible under a Creative Commons license (CC BY-NC-SA 4.0). Our dataset, code and pretrained weights for SISR methods are available: https://github.com/sbelharbi/sr-caco-2.",
+    "authors": [
+      "Soufiane Belharbi",
+      "Mara KM Whitford",
+      "Phuong Hoang",
+      "Shakeeb Murtaza",
+      "Luke McCaffrey",
+      "Eric Granger"
+    ],
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2406.09168v2",
+    "keywords": [
+      "fluorescence microscopy super-resolution"
+    ],
+    "categories": [
+      "eess.IV",
+      "cs.CV",
+      "cs.LG"
+    ]
+  },
+  {
+    "id": "paper_036",
+    "arxiv_id": "1904.04283v3",
+    "title": "Harnessing Sparsity over the Continuum: Atomic Norm Minimization for Super Resolution",
+    "abstract": "Convex optimization recently emerges as a compelling framework for performing super resolution, garnering significant attention from multiple communities spanning signal processing, applied mathematics, and optimization. This article offers a friendly exposition to atomic norm minimization as a canonical convex approach to solve super resolution problems. The mathematical foundations and performances guarantees of this approach are presented, and its application in super resolution image reconstruction for single-molecule fluorescence microscopy are highlighted.",
+    "authors": [
+      "Yuejie Chi",
+      "Maxime Ferreira Da Costa"
+    ],
+    "year": 2019,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/1904.04283v3",
+    "keywords": [
+      "fluorescence microscopy super-resolution"
+    ],
+    "categories": [
+      "eess.SP",
+      "cs.IT",
+      "math.OC"
+    ]
+  },
+  {
+    "id": "paper_037",
+    "arxiv_id": "2304.08291v1",
+    "title": "Refusion: Enabling Large-Size Realistic Image Restoration with Latent-Space Diffusion Models",
+    "abstract": "This work aims to improve the applicability of diffusion models in realistic image restoration. Specifically, we enhance the diffusion model in several aspects such as network architecture, noise level, denoising steps, training image size, and optimizer/scheduler. We show that tuning these hyperparameters allows us to achieve better performance on both distortion and perceptual scores. We also propose a U-Net based latent diffusion model which performs diffusion in a low-resolution latent space while preserving high-resolution information from the original input for the decoding process. Compared to the previous latent-diffusion model which trains a VAE-GAN to compress the image, our proposed U-Net compression strategy is significantly more stable and can recover highly accurate images without relying on adversarial optimization. Importantly, these modifications allow us to apply diffusion models to various image restoration tasks, including real-world shadow removal, HR non-homogeneous dehazing, stereo super-resolution, and bokeh effect transformation. By simply replacing the datasets and slightly changing the noise network, our model, named Refusion, is able to deal with large-size images (e.g., 6000 x 4000 x 3 in HR dehazing) and produces good results on all the above restoration problems. Our Refusion achieves the best perceptual performance in the NTIRE 2023 Image Shadow Removal Challenge and wins 2nd place overall.",
+    "authors": [
+      "Ziwei Luo",
+      "Fredrik K. Gustafsson",
+      "Zheng Zhao",
+      "Jens Sjölund",
+      "Thomas B. Schön"
+    ],
+    "year": 2023,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2304.08291v1",
+    "keywords": [
+      "diffusion image restoration"
+    ],
+    "categories": [
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "paper_038",
+    "arxiv_id": "2308.09388v3",
+    "title": "Diffusion Models for Image Restoration and Enhancement: A Comprehensive Survey",
+    "abstract": "Image restoration (IR) has been an indispensable and challenging task in the low-level vision field, which strives to improve the subjective quality of images distorted by various forms of degradation. Recently, the diffusion model has achieved significant advancements in the visual generation of AIGC, thereby raising an intuitive question, \"whether diffusion model can boost image restoration\". To answer this, some pioneering studies attempt to integrate diffusion models into the image restoration task, resulting in superior performances than previous GAN-based methods. Despite that, a comprehensive and enlightening survey on diffusion model-based image restoration remains scarce. In this paper, we are the first to present a comprehensive review of recent diffusion model-based methods on image restoration, encompassing the learning paradigm, conditional strategy, framework design, modeling strategy, and evaluation. Concretely, we first introduce the background of the diffusion model briefly and then present two prevalent workflows that exploit diffusion models in image restoration. Subsequently, we classify and emphasize the innovative designs using diffusion models for both IR and blind/real-world IR, intending to inspire future development. To evaluate existing methods thoroughly, we summarize the commonly-used dataset, implementation details, and evaluation metrics. Additionally, we present the objective comparison for open-sourced methods across three tasks, including image super-resolution, deblurring, and inpainting. Ultimately, informed by the limitations in existing works, we propose five potential and challenging directions for the future research of diffusion model-based IR, including sampling efficiency, model compression, distortion simulation and estimation, distortion invariant learning, and framework design.",
+    "authors": [
+      "Xin Li",
+      "Yulin Ren",
+      "Xin Jin",
+      "Cuiling Lan",
+      "Xingrui Wang",
+      "Wenjun Zeng",
+      "Xinchao Wang",
+      "Zhibo Chen"
+    ],
+    "year": 2023,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2308.09388v3",
+    "keywords": [
+      "diffusion image restoration"
+    ],
+    "categories": [
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "paper_039",
+    "arxiv_id": "2406.19030v2",
+    "title": "DiffLoss: unleashing diffusion model as constraint for training image restoration network",
+    "abstract": "Image restoration aims to enhance low quality images, producing high quality images that exhibit natural visual characteristics and fine semantic attributes. Recently, the diffusion model has emerged as a powerful technique for image generation, and it has been explicitly employed as a backbone in image restoration tasks, yielding excellent results. However, it suffers from the drawbacks of slow inference speed and large model parameters due to its intrinsic characteristics. In this paper, we introduce a new perspective that implicitly leverages the diffusion model to assist the training of image restoration network, called DiffLoss, which drives the restoration results to be optimized for naturalness and semantic-aware visual effect. To achieve this, we utilize the mode coverage capability of the diffusion model to approximate the distribution of natural images and explore its ability to capture image semantic attributes. On the one hand, we extract intermediate noise to leverage its modeling capability of the distribution of natural images, which serves as a naturalness-oriented optimization space. On the other hand, we utilize the bottleneck features of diffusion model to harness its semantic attributes serving as a constraint on semantic level. By combining these two designs, the overall loss function is able to improve the perceptual quality of image restoration, resulting in visually pleasing and semantically enhanced outcomes. To validate the effectiveness of our method, we conduct experiments on various common image restoration tasks and benchmarks. Extensive experimental results demonstrate that our approach enhances the visual quality and semantic perception of the restoration network.",
+    "authors": [
+      "Jiangtong Tan",
+      "Feng Zhao"
+    ],
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2406.19030v2",
+    "keywords": [
+      "diffusion image restoration"
+    ],
+    "categories": [
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "paper_040",
+    "arxiv_id": "2407.03635v2",
+    "title": "SSP-IR: Semantic and Structure Priors for Diffusion-based Realistic Image Restoration",
+    "abstract": "Realistic image restoration is a crucial task in computer vision, and diffusion-based models for image restoration have garnered significant attention due to their ability to produce realistic results. Restoration can be seen as a controllable generation conditioning on priors. However, due to the severity of image degradation, existing diffusion-based restoration methods cannot fully exploit priors from low-quality images and still have many challenges in perceptual quality, semantic fidelity, and structure accuracy. Based on the challenges, we introduce a novel image restoration method, SSP-IR. Our approach aims to fully exploit semantic and structure priors from low-quality images to guide the diffusion model in generating semantically faithful and structurally accurate natural restoration results. Specifically, we integrate the visual comprehension capabilities of Multimodal Large Language Models (explicit) and the visual representations of the original image (implicit) to acquire accurate semantic prior. To extract degradation-independent structure prior, we introduce a Processor with RGB and FFT constraints to extract structure prior from the low-quality images, guiding the diffusion model and preventing the generation of unreasonable artifacts. Lastly, we employ a multi-level attention mechanism to integrate the acquired semantic and structure priors. The qualitative and quantitative results demonstrate that our method outperforms other state-of-the-art methods overall on both synthetic and real-world datasets. Our project page is https://zyhrainbow.github.io/projects/SSP-IR.",
+    "authors": [
+      "Yuhong Zhang",
+      "Hengsheng Zhang",
+      "Zhengxue Cheng",
+      "Rong Xie",
+      "Li Song",
+      "Wenjun Zhang"
+    ],
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2407.03635v2",
+    "keywords": [
+      "diffusion image restoration"
+    ],
+    "categories": [
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "paper_041",
+    "arxiv_id": "2501.10325v1",
+    "title": "DiffStereo: High-Frequency Aware Diffusion Model for Stereo Image Restoration",
+    "abstract": "Diffusion models (DMs) have achieved promising performance in image restoration but haven't been explored for stereo images. The application of DM in stereo image restoration is confronted with a series of challenges. The need to reconstruct two images exacerbates DM's computational cost. Additionally, existing latent DMs usually focus on semantic information and remove high-frequency details as redundancy during latent compression, which is precisely what matters for image restoration. To address the above problems, we propose a high-frequency aware diffusion model, DiffStereo for stereo image restoration as the first attempt at DM in this domain. Specifically, DiffStereo first learns latent high-frequency representations (LHFR) of HQ images. DM is then trained in the learned space to estimate LHFR for stereo images, which are fused into a transformer-based stereo image restoration network providing beneficial high-frequency information of corresponding HQ images. The resolution of LHFR is kept the same as input images, which preserves the inherent texture from distortion. And the compression in channels alleviates the computational burden of DM. Furthermore, we devise a position encoding scheme when integrating the LHFR into the restoration network, enabling distinctive guidance in different depths of the restoration network. Comprehensive experiments verify that by combining generative DM and transformer, DiffStereo achieves both higher reconstruction accuracy and better perceptual quality on stereo super-resolution, deblurring, and low-light enhancement compared with state-of-the-art methods.",
+    "authors": [
+      "Huiyun Cao",
+      "Yuan Shi",
+      "Bin Xia",
+      "Xiaoyu Jin",
+      "Wenming Yang"
+    ],
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2501.10325v1",
+    "keywords": [
+      "diffusion image restoration"
+    ],
+    "categories": [
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "paper_042",
+    "arxiv_id": "2305.08995v1",
+    "title": "Denoising Diffusion Models for Plug-and-Play Image Restoration",
+    "abstract": "Plug-and-play Image Restoration (IR) has been widely recognized as a flexible and interpretable method for solving various inverse problems by utilizing any off-the-shelf denoiser as the implicit image prior. However, most existing methods focus on discriminative Gaussian denoisers. Although diffusion models have shown impressive performance for high-quality image synthesis, their potential to serve as a generative denoiser prior to the plug-and-play IR methods remains to be further explored. While several other attempts have been made to adopt diffusion models for image restoration, they either fail to achieve satisfactory results or typically require an unacceptable number of Neural Function Evaluations (NFEs) during inference. This paper proposes DiffPIR, which integrates the traditional plug-and-play method into the diffusion sampling framework. Compared to plug-and-play IR methods that rely on discriminative Gaussian denoisers, DiffPIR is expected to inherit the generative ability of diffusion models. Experimental results on three representative IR tasks, including super-resolution, image deblurring, and inpainting, demonstrate that DiffPIR achieves state-of-the-art performance on both the FFHQ and ImageNet datasets in terms of reconstruction faithfulness and perceptual quality with no more than 100 NFEs. The source code is available at {\\url{https://github.com/yuanzhi-zhu/DiffPIR}}",
+    "authors": [
+      "Yuanzhi Zhu",
+      "Kai Zhang",
+      "Jingyun Liang",
+      "Jiezhang Cao",
+      "Bihan Wen",
+      "Radu Timofte",
+      "Luc Van Gool"
+    ],
+    "year": 2023,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2305.08995v1",
+    "keywords": [
+      "diffusion image restoration"
+    ],
+    "categories": [
+      "cs.CV",
+      "eess.IV"
+    ]
+  },
+  {
+    "id": "paper_043",
+    "arxiv_id": "2411.12450v1",
+    "title": "Frequency-Aware Guidance for Blind Image Restoration via Diffusion Models",
+    "abstract": "Blind image restoration remains a significant challenge in low-level vision tasks. Recently, denoising diffusion models have shown remarkable performance in image synthesis. Guided diffusion models, leveraging the potent generative priors of pre-trained models along with a differential guidance loss, have achieved promising results in blind image restoration. However, these models typically consider data consistency solely in the spatial domain, often resulting in distorted image content. In this paper, we propose a novel frequency-aware guidance loss that can be integrated into various diffusion models in a plug-and-play manner. Our proposed guidance loss, based on 2D discrete wavelet transform, simultaneously enforces content consistency in both the spatial and frequency domains. Experimental results demonstrate the effectiveness of our method in three blind restoration tasks: blind image deblurring, imaging through turbulence, and blind restoration for multiple degradations. Notably, our method achieves a significant improvement in PSNR score, with a remarkable enhancement of 3.72\\,dB in image deblurring. Moreover, our method exhibits superior capability in generating images with rich details and reduced distortion, leading to the best visual quality.",
+    "authors": [
+      "Jun Xiao",
+      "Zihang Lyu",
+      "Hao Xie",
+      "Cong Zhang",
+      "Yakun Ju",
+      "Changjian Shui",
+      "Kin-Man Lam"
+    ],
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2411.12450v1",
+    "keywords": [
+      "diffusion image restoration"
+    ],
+    "categories": [
+      "cs.CV",
+      "eess.IV"
+    ]
+  },
+  {
+    "id": "paper_044",
+    "arxiv_id": "2305.13819v2",
+    "title": "WaveDM: Wavelet-Based Diffusion Models for Image Restoration",
+    "abstract": "Latest diffusion-based methods for many image restoration tasks outperform traditional models, but they encounter the long-time inference problem. To tackle it, this paper proposes a Wavelet-Based Diffusion Model (WaveDM). WaveDM learns the distribution of clean images in the wavelet domain conditioned on the wavelet spectrum of degraded images after wavelet transform, which is more time-saving in each step of sampling than modeling in the spatial domain. To ensure restoration performance, a unique training strategy is proposed where the low-frequency and high-frequency spectrums are learned using distinct modules. In addition, an Efficient Conditional Sampling (ECS) strategy is developed from experiments, which reduces the number of total sampling steps to around 5. Evaluations on twelve benchmark datasets including image raindrop removal, rain steaks removal, dehazing, defocus deblurring, demoiréing, and denoising demonstrate that WaveDM achieves state-of-the-art performance with the efficiency that is comparable to traditional one-pass methods and over 100$\\times$ faster than existing image restoration methods using vanilla diffusion models.",
+    "authors": [
+      "Yi Huang",
+      "Jiancheng Huang",
+      "Jianzhuang Liu",
+      "Mingfu Yan",
+      "Yu Dong",
+      "Jiaxi Lv",
+      "Chaoqi Chen",
+      "Shifeng Chen"
+    ],
+    "year": 2023,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2305.13819v2",
+    "keywords": [
+      "diffusion image restoration"
+    ],
+    "categories": [
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "paper_045",
+    "arxiv_id": "2412.12550v1",
+    "title": "Consistent Diffusion: Denoising Diffusion Model with Data-Consistent Training for Image Restoration",
+    "abstract": "In this work, we address the limitations of denoising diffusion models (DDMs) in image restoration tasks, particularly the shape and color distortions that can compromise image quality. While DDMs have demonstrated a promising performance in many applications such as text-to-image synthesis, their effectiveness in image restoration is often hindered by shape and color distortions. We observe that these issues arise from inconsistencies between the training and testing data used by DDMs. Based on our observation, we propose a novel training method, named data-consistent training, which allows the DDMs to access images with accumulated errors during training, thereby ensuring the model to learn to correct these errors. Experimental results show that, across five image restoration tasks, our method has significant improvements over state-of-the-art methods while effectively minimizing distortions and preserving image fidelity.",
+    "authors": [
+      "Xinlong Cheng",
+      "Tiantian Cao",
+      "Guoan Cheng",
+      "Bangxuan Huang",
+      "Xinghan Tian",
+      "Ye Wang",
+      "Xiaoyu He",
+      "Weixin Li",
+      "Tianfan Xue",
+      "Xuan Dong"
+    ],
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2412.12550v1",
+    "keywords": [
+      "diffusion image restoration"
+    ],
+    "categories": [
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "paper_046",
+    "arxiv_id": "2503.01288v1",
+    "title": "Reconciling Stochastic and Deterministic Strategies for Zero-shot Image Restoration using Diffusion Model in Dual",
+    "abstract": "Plug-and-play (PnP) methods offer an iterative strategy for solving image restoration (IR) problems in a zero-shot manner, using a learned \\textit{discriminative denoiser} as the implicit prior. More recently, a sampling-based variant of this approach, which utilizes a pre-trained \\textit{generative diffusion model}, has gained great popularity for solving IR problems through stochastic sampling. The IR results using PnP with a pre-trained diffusion model demonstrate distinct advantages compared to those using discriminative denoisers, \\ie improved perceptual quality while sacrificing the data fidelity. The unsatisfactory results are due to the lack of integration of these strategies in the IR tasks. In this work, we propose a novel zero-shot IR scheme, dubbed Reconciling Diffusion Model in Dual (RDMD), which leverages only a \\textbf{single} pre-trained diffusion model to construct \\textbf{two} complementary regularizers. Specifically, the diffusion model in RDMD will iteratively perform deterministic denoising and stochastic sampling, aiming to achieve high-fidelity image restoration with appealing perceptual quality. RDMD also allows users to customize the distortion-perception tradeoff with a single hyperparameter, enhancing the adaptability of the restoration process in different practical scenarios. Extensive experiments on several IR tasks demonstrate that our proposed method could achieve superior results compared to existing approaches on both the FFHQ and ImageNet datasets.",
+    "authors": [
+      "Chong Wang",
+      "Lanqing Guo",
+      "Zixuan Fu",
+      "Siyuan Yang",
+      "Hao Cheng",
+      "Alex C. Kot",
+      "Bihan Wen"
+    ],
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2503.01288v1",
+    "keywords": [
+      "diffusion image restoration"
+    ],
+    "categories": [
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "paper_047",
+    "arxiv_id": "2404.07770v1",
+    "title": "Joint Conditional Diffusion Model for Image Restoration with Mixed Degradations",
+    "abstract": "Image restoration is rather challenging in adverse weather conditions, especially when multiple degradations occur simultaneously. Blind image decomposition was proposed to tackle this issue, however, its effectiveness heavily relies on the accurate estimation of each component. Although diffusion-based models exhibit strong generative abilities in image restoration tasks, they may generate irrelevant contents when the degraded images are severely corrupted. To address these issues, we leverage physical constraints to guide the whole restoration process, where a mixed degradation model based on atmosphere scattering model is constructed. Then we formulate our Joint Conditional Diffusion Model (JCDM) by incorporating the degraded image and degradation mask to provide precise guidance. To achieve better color and detail recovery results, we further integrate a refinement network to reconstruct the restored image, where Uncertainty Estimation Block (UEB) is employed to enhance the features. Extensive experiments performed on both multi-weather and weather-specific datasets demonstrate the superiority of our method over state-of-the-art competing methods.",
+    "authors": [
+      "Yufeng Yue",
+      "Meng Yu",
+      "Luojie Yang",
+      "Yi Yang"
+    ],
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2404.07770v1",
+    "keywords": [
+      "diffusion image restoration"
+    ],
+    "categories": [
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "paper_048",
+    "arxiv_id": "2403.11157v1",
+    "title": "Selective Hourglass Mapping for Universal Image Restoration Based on Diffusion Model",
+    "abstract": "Universal image restoration is a practical and potential computer vision task for real-world applications. The main challenge of this task is handling the different degradation distributions at once. Existing methods mainly utilize task-specific conditions (e.g., prompt) to guide the model to learn different distributions separately, named multi-partite mapping. However, it is not suitable for universal model learning as it ignores the shared information between different tasks. In this work, we propose an advanced selective hourglass mapping strategy based on diffusion model, termed DiffUIR. Two novel considerations make our DiffUIR non-trivial. Firstly, we equip the model with strong condition guidance to obtain accurate generation direction of diffusion model (selective). More importantly, DiffUIR integrates a flexible shared distribution term (SDT) into the diffusion algorithm elegantly and naturally, which gradually maps different distributions into a shared one. In the reverse process, combined with SDT and strong condition guidance, DiffUIR iteratively guides the shared distribution to the task-specific distribution with high image quality (hourglass). Without bells and whistles, by only modifying the mapping strategy, we achieve state-of-the-art performance on five image restoration tasks, 22 benchmarks in the universal setting and zero-shot generalization setting. Surprisingly, by only using a lightweight model (only 0.89M), we could achieve outstanding performance. The source code and pre-trained models are available at https://github.com/iSEE-Laboratory/DiffUIR",
+    "authors": [
+      "Dian Zheng",
+      "Xiao-Ming Wu",
+      "Shuzhou Yang",
+      "Jian Zhang",
+      "Jian-Fang Hu",
+      "Wei-Shi Zheng"
+    ],
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2403.11157v1",
+    "keywords": [
+      "diffusion image restoration"
+    ],
+    "categories": [
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "paper_049",
+    "arxiv_id": "1309.2057v1",
+    "title": "Single image super resolution in spatial and wavelet domain",
+    "abstract": "Recently single image super resolution is very important research area to generate high resolution image from given low resolution image. Algorithms of single image resolution are mainly based on wavelet domain and spatial domain. Filters support to model the regularity of natural images is exploited in wavelet domain while edges of images get sharp during up sampling in spatial domain. Here single image super resolution algorithm is presented which based on both spatial and wavelet domain and take the advantage of both. Algorithm is iterative and use back projection to minimize reconstruction error. Wavelet based denoising method is also introduced to remove noise.",
+    "authors": [
+      "Sapan Naik",
+      "Nikunj Patel"
+    ],
+    "year": 2013,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/1309.2057v1",
+    "keywords": [
+      "single image super-resolution"
+    ],
+    "categories": [
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "paper_050",
+    "arxiv_id": "2111.05014v1",
+    "title": "GDCA: GAN-based single image super resolution with Dual discriminators and Channel Attention",
+    "abstract": "Single Image Super-Resolution (SISR) is a very active research field. This paper addresses SISR by using a GAN-based approach with dual discriminators and incorporating it with an attention mechanism. The experimental results show that GDCA can generate sharper and high pleasing images compare to other conventional methods.",
+    "authors": [
+      "Thanh Nguyen",
+      "Hieu Hoang",
+      "Chang D. Yoo"
+    ],
+    "year": 2021,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2111.05014v1",
+    "keywords": [
+      "single image super-resolution"
+    ],
+    "categories": [
+      "eess.IV",
+      "cs.AI",
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "paper_051",
+    "arxiv_id": "1801.10319v1",
+    "title": "SESR: Single Image Super Resolution with Recursive Squeeze and Excitation Networks",
+    "abstract": "Single image super resolution is a very important computer vision task, with a wide range of applications. In recent years, the depth of the super-resolution model has been constantly increasing, but with a small increase in performance, it has brought a huge amount of computation and memory consumption. In this work, in order to make the super resolution models more effective, we proposed a novel single image super resolution method via recursive squeeze and excitation networks (SESR). By introducing the squeeze and excitation module, our SESR can model the interdependencies and relationships between channels and that makes our model more efficiency. In addition, the recursive structure and progressive reconstruction method in our model minimized the layers and parameters and enabled SESR to simultaneously train multi-scale super resolution in a single model. After evaluating on four benchmark test sets, our model is proved to be above the state-of-the-art methods in terms of speed and accuracy.",
+    "authors": [
+      "Xi Cheng",
+      "Xiang Li",
+      "Ying Tai",
+      "Jian Yang"
+    ],
+    "year": 2018,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/1801.10319v1",
+    "keywords": [
+      "single image super-resolution"
+    ],
+    "categories": [
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "paper_052",
+    "arxiv_id": "2101.02802v1",
+    "title": "Single Image Super-Resolution",
+    "abstract": "This study presents a chronological overview of the single image super-resolution problem. We first define the problem thoroughly and mention some of the serious challenges. Then the problem formulation and the performance metrics are defined. We give an overview of the previous methods relying on reconstruction based solutions and then continue with the deep learning approaches. We pick 3 landmark architectures and present their results quantitatively. We see that the latest proposed network gives favorable output compared to the previous methods.",
+    "authors": [
+      "Baran Ataman",
+      "Mert Seker",
+      "David Mckee"
+    ],
+    "year": 2021,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2101.02802v1",
+    "keywords": [
+      "single image super-resolution"
+    ],
+    "categories": [
+      "eess.IV",
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "paper_053",
+    "arxiv_id": "2104.07566v3",
+    "title": "BAM: A Balanced Attention Mechanism for Single Image Super Resolution",
+    "abstract": "Recovering texture information from the aliasing regions has always been a major challenge for Single Image Super Resolution (SISR) task. These regions are often submerged in noise so that we have to restore texture details while suppressing noise. To address this issue, we propose a Balanced Attention Mechanism (BAM), which consists of Avgpool Channel Attention Module (ACAM) and Maxpool Spatial Attention Module (MSAM) in parallel. ACAM is designed to suppress extreme noise in the large scale feature maps while MSAM preserves high-frequency texture details. Thanks to the parallel structure, these two modules not only conduct self-optimization, but also mutual optimization to obtain the balance of noise reduction and high-frequency texture restoration during the back propagation process, and the parallel structure makes the inference faster. To verify the effectiveness and robustness of BAM, we applied it to 10 SOTA SISR networks. The results demonstrate that BAM can efficiently improve the networks performance, and for those originally with attention mechanism, the substitution with BAM further reduces the amount of parameters and increases the inference speed. Moreover, we present a dataset with rich texture aliasing regions in real scenes, named realSR7. Experiments prove that BAM achieves better super-resolution results on the aliasing area.",
+    "authors": [
+      "Fanyi Wang",
+      "Haotian Hu",
+      "Cheng Shen"
+    ],
+    "year": 2021,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2104.07566v3",
+    "keywords": [
+      "single image super-resolution"
+    ],
+    "categories": [
+      "eess.IV",
+      "cs.CV",
+      "cs.LG"
+    ]
+  },
+  {
+    "id": "paper_054",
+    "arxiv_id": "2105.10288v1",
+    "title": "Extremely Lightweight Quantization Robust Real-Time Single-Image Super Resolution for Mobile Devices",
+    "abstract": "Single-Image Super Resolution (SISR) is a classical computer vision problem and it has been studied for over decades. With the recent success of deep learning methods, recent work on SISR focuses solutions with deep learning methodologies and achieves state-of-the-art results. However most of the state-of-the-art SISR methods contain millions of parameters and layers, which limits their practical applications. In this paper, we propose a hardware (Synaptics Dolphin NPU) limitation aware, extremely lightweight quantization robust real-time super resolution network (XLSR). The proposed model's building block is inspired from root modules for Image classification. We successfully applied root modules to SISR problem, further more to make the model uint8 quantization robust we used Clipped ReLU at the last layer of the network and achieved great balance between reconstruction quality and runtime. Furthermore, although the proposed network contains 30x fewer parameters than VDSR its performance surpasses it on Div2K validation set. The network proved itself by winning Mobile AI 2021 Real-Time Single Image Super Resolution Challenge.",
+    "authors": [
+      "Mustafa Ayazoglu"
+    ],
+    "year": 2021,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2105.10288v1",
+    "keywords": [
+      "single image super-resolution"
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG",
+      "eess.IV"
+    ]
+  },
+  {
+    "id": "paper_055",
+    "arxiv_id": "1907.02843v1",
+    "title": "Distilling with Residual Network for Single Image Super Resolution",
+    "abstract": "Recently, the deep convolutional neural network (CNN) has made remarkable progress in single image super resolution(SISR). However, blindly using the residual structure and dense structure to extract features from LR images, can cause the network to be bloated and difficult to train. To address these problems, we propose a simple and efficient distilling with residual network(DRN) for SISR. In detail, we propose residual distilling block(RDB) containing two branches, while one branch performs a residual operation and the other branch distills effective information. To further improve efficiency, we design residual distilling group(RDG) by stacking some RDBs and one long skip connection, which can effectively extract local features and fuse them with global features. These efficient features beneficially contribute to image reconstruction. Experiments on benchmark datasets demonstrate that our DRN is superior to the state-of-the-art methods, specifically has a better trade-off between performance and model size.",
+    "authors": [
+      "Xiaopeng Sun",
+      "Wen Lu",
+      "Rui Wang",
+      "Furui Bai"
+    ],
+    "year": 2019,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/1907.02843v1",
+    "keywords": [
+      "single image super-resolution"
+    ],
+    "categories": [
+      "cs.CV",
+      "eess.IV"
+    ]
+  },
+  {
+    "id": "paper_056",
+    "arxiv_id": "2003.10689v1",
+    "title": "Learning regularization and intensity-gradient-based fidelity for single image super resolution",
+    "abstract": "How to extract more and useful information for single image super resolution is an imperative and difficult problem. Learning-based method is a representative method for such task. However, the results are not so stable as there may exist big difference between the training data and the test data. The regularization-based method can effectively utilize the self-information of observation. However, the degradation model used in regularization-based method just considers the degradation in intensity space. It may not reconstruct images well as the degradation reflections in various feature space are not considered. In this paper, we first study the image degradation progress, and establish degradation model both in intensity and gradient space. Thus, a comprehensive data consistency constraint is established for the reconstruction. Consequently, more useful information can be extracted from the observed data. Second, the regularization term is learned by a designed symmetric residual deep neural-network. It can search similar external information from a predefined dataset avoiding the artificial tendency. Finally, the proposed fidelity term and designed regularization term are embedded into the regularization framework. Further, an optimization method is developed based on the half-quadratic splitting method and the pseudo conjugate method. Experimental results indicated that the subjective and the objective metric corresponding to the proposed method were better than those obtained by the comparison methods.",
+    "authors": [
+      "Hu Liang",
+      "Shengrong Zhao"
+    ],
+    "year": 2020,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2003.10689v1",
+    "keywords": [
+      "single image super-resolution"
+    ],
+    "categories": [
+      "eess.IV",
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "paper_057",
+    "arxiv_id": "2008.08767v1",
+    "title": "Single Image Super-Resolution via a Holistic Attention Network",
+    "abstract": "Informative features play a crucial role in the single image super-resolution task. Channel attention has been demonstrated to be effective for preserving information-rich features in each layer. However, channel attention treats each convolution layer as a separate process that misses the correlation among different layers. To address this problem, we propose a new holistic attention network (HAN), which consists of a layer attention module (LAM) and a channel-spatial attention module (CSAM), to model the holistic interdependencies among layers, channels, and positions. Specifically, the proposed LAM adaptively emphasizes hierarchical features by considering correlations among layers. Meanwhile, CSAM learns the confidence at all the positions of each channel to selectively capture more informative features. Extensive experiments demonstrate that the proposed HAN performs favorably against the state-of-the-art single image super-resolution approaches.",
+    "authors": [
+      "Ben Niu",
+      "Weilei Wen",
+      "Wenqi Ren",
+      "Xiangde Zhang",
+      "Lianping Yang",
+      "Shuzhen Wang",
+      "Kaihao Zhang",
+      "Xiaochun Cao",
+      "Haifeng Shen"
+    ],
+    "year": 2020,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2008.08767v1",
+    "keywords": [
+      "single image super-resolution"
+    ],
+    "categories": [
+      "eess.IV",
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "paper_058",
+    "arxiv_id": "1511.02228v1",
+    "title": "Seven ways to improve example-based single image super resolution",
+    "abstract": "In this paper we present seven techniques that everybody should know to improve example-based single image super resolution (SR): 1) augmentation of data, 2) use of large dictionaries with efficient search structures, 3) cascading, 4) image self-similarities, 5) back projection refinement, 6) enhanced prediction by consistency check, and 7) context reasoning. We validate our seven techniques on standard SR benchmarks (i.e. Set5, Set14, B100) and methods (i.e. A+, SRCNN, ANR, Zeyde, Yang) and achieve substantial improvements.The techniques are widely applicable and require no changes or only minor adjustments of the SR methods. Moreover, our Improved A+ (IA) method sets new state-of-the-art results outperforming A+ by up to 0.9dB on average PSNR whilst maintaining a low time complexity.",
+    "authors": [
+      "Radu Timofte",
+      "Rasmus Rothe",
+      "Luc Van Gool"
+    ],
+    "year": 2015,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/1511.02228v1",
+    "keywords": [
+      "single image super-resolution"
+    ],
+    "categories": [
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "paper_059",
+    "arxiv_id": "2304.10870v2",
+    "title": "Ultra Sharp : Study of Single Image Super Resolution using Residual Dense Network",
+    "abstract": "For years, Single Image Super Resolution (SISR) has been an interesting and ill-posed problem in computer vision. The traditional super-resolution (SR) imaging approaches involve interpolation, reconstruction, and learning-based methods. Interpolation methods are fast and uncomplicated to compute, but they are not so accurate and reliable. Reconstruction-based methods are better compared with interpolation methods, but they are time-consuming and the quality degrades as the scaling increases. Even though learning-based methods like Markov random chains are far better than all the previous ones, they are unable to match the performance of deep learning models for SISR. This study examines the Residual Dense Networks architecture proposed by Yhang et al. [17] and analyzes the importance of its components. By leveraging hierarchical features from original low-resolution (LR) images, this architecture achieves superior performance, with a network structure comprising four main blocks, including the residual dense block (RDB) as the core. Through investigations of each block and analyses using various loss metrics, the study evaluates the effectiveness of the architecture and compares it to other state-of-the-art models that differ in both architecture and components.",
+    "authors": [
+      "Karthick Prasad Gunasekaran"
+    ],
+    "year": 2023,
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2304.10870v2",
+    "keywords": [
+      "single image super-resolution"
+    ],
+    "categories": [
+      "cs.CV",
+      "eess.IV"
+    ]
+  }
+]
